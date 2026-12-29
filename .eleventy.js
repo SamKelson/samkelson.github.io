@@ -9,7 +9,6 @@ const autoprefixer = require("autoprefixer");
 const markdownIt = require("markdown-it");
 const markdownItRenderer = new markdownIt();
 const markdownItAnchor = require("markdown-it-anchor");
-const mdBiblatex = require('@arothuis/markdown-it-biblatex');
 const pluginTOC = require("eleventy-plugin-toc");
 const moment = require("moment");
 const description = require("eleventy-plugin-description");
@@ -316,9 +315,6 @@ module.exports = function (eleventyConfig) {
             .use(require("markdown-it-footnote"))
             .use(markdownItAnchor, mdAnchorOpts)
             .use(imageLocationFixer)
-            .use(mdBiblatex, {
-                bibPath: "./src/assets/bibliography.bib",
-            })
     );
 
     // override markdown-it-footnote anchor template to use a different unicode character

@@ -104,6 +104,8 @@
     background: rgba(231, 155, 240, 0.16);
   }
 
+  .op-pages:not(:has(a)) { display: none; }
+
   .op-pages {
     margin-top: auto;
     padding-top: 1rem;
@@ -294,7 +296,7 @@
     }
 
     .op-nav { position: relative; display: flex; flex: 1; overflow-x: auto; scrollbar-width: none; }
-    .op-pages {
+    .op-pages:has(a) {
       flex: none;
       margin: 0 0 0 0.5rem;
       padding: 0 0 0 0.5rem;

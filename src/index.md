@@ -128,12 +128,6 @@ Tutored students in introductory physics concepts at an accelerated level. Cours
 ### Justice Brandeis Scholarship | Fall 2021 – Spring 2025
 ### Upstate New York JSHS Sub-Regionals, Physical Sciences, 1st place | Feb 2021
 
-## Projects
-
-{% include components/project-cards.html %}
-
-[All projects](/projects/)
-
 ## Contact
 
 - [HSX staff page](https://www.hsx.wisc.edu/staff/kelson-sam/)
