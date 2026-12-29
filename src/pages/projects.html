@@ -49,5 +49,14 @@ header:
             fitWidth: true,
             gutter: 20
           });
+
+          // Cards grow as their images and fonts load, so redo the layout
+          // whenever a card changes size. Otherwise they overlap on first load.
+          var resizeObserver = new ResizeObserver(function() {
+            msnry.layout();
+          });
+          grid.querySelectorAll('.card').forEach(function(card) {
+            resizeObserver.observe(card);
+          });
         });
 </script>
