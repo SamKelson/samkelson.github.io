@@ -1,33 +1,34 @@
-
 <!doctype html>
 <!--
-  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
-  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
   Free for personal and commercial use under the MIT license
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
-<html lang='en-US' class="no-js">
+
+<html lang="en-US" class="no-js">
   <head>
     <meta charset="utf-8">
 
 <!-- begin _includes/seo.html -->
-<title>Hello - Sam Kelson</title>
-<meta name="description" content="I am an undergraduate student at Brandeis University studying Physics, Mathmatics, and Computer Science.">
+<title>Home - Sam Kelson</title>
+<meta name="description" content="Sam Kelson is a PhD student in Nuclear Engineering and Engineering Physics at UW–Madison, working on the HSX stellarator.">
 
 
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Sam Kelson">
-<meta property="og:title" content="Hello">
+<meta property="og:title" content="Home">
 <meta property="og:url" content="https://samkelson.github.io/">
 
 
-  <meta property="og:description" content="I am an undergraduate student at Brandeis University studying Physics, Mathmatics, and Computer Science.">
+  <meta property="og:description" content="Sam Kelson is a PhD student in Nuclear Engineering and Engineering Physics at UW–Madison, working on the HSX stellarator.">
 
 
 
-  <meta property="og:image" content="https://samkelson.github.io/assets/images/sun-space-header.jpg">
+  <meta property="og:image" content="https://samkelson.github.io">
 
 
 
@@ -68,12 +69,13 @@
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
 </script>
 
 <!-- For all browsers -->
 <link rel="stylesheet" href="/assets/styles/minimal-mistakes.css">
-<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css"></noscript>
 
 <meta name="google-site-verification" content="wTUyk60X6_1EZ-bxZCY-C9yCqLAkxw0IqwThVVDFQ-o" />
 
@@ -102,181 +104,176 @@
 
 <!-- end custom head snippets -->
 
+    <script src="/assets/js/onepage.js" defer></script>
   </head>
+  <body class="onepage">
+    <a class="op-skip" href="#content">Skip to content</a>
 
-  <body class="layout--">
-    <nav class="skip-links">
-  <ul>
-    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
-    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
-    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
-  </ul>
-</nav>
+    <div class="op-background" aria-hidden="true">
+      <video muted playsinline preload="none" tabindex="-1" poster="/assets/video/background.jpg" data-src="/assets/video/background.mp4" data-src-small="/assets/video/background-small.mp4"></video>
+    </div>
 
-    <!--[if lt IE 9]>
-<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
-<![endif]-->
-
-    
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        
-        <a class="site-title" href="/">
-          Sam Kelson
-          
-        </a>
-        <ul class="visible-links"><li class="masthead__menu-item">
-              <a href="/">Home</a>
-            </li><li class="masthead__menu-item">
-              <a href="/about/">About</a>
-            </li><li class="masthead__menu-item">
-              <a href="/projects/">Projects</a>
-            </li><li class="masthead__menu-item">
-              <a href="/blog/">Blog</a>
-            </li></ul>
-        
-        <button class="greedy-nav__toggle hidden" type="button">
-          <span class="visually-hidden">Toggle menu</span>
-          <div class="navicon"></div>
-        </button>
-        <ul class="hidden-links hidden"></ul>
+    <header class="op-sidebar">
+      <a class="op-identity" href="/#about">
+        <img src="/assets/images/thumbs/avatar.jpg" alt="">
+        <strong>Sam Kelson</strong>
+      </a>
+      <nav class="op-nav" aria-label="Home page sections">
+        <a href="/#about">About</a>
+        <a href="/#education">Education</a>
+        <a href="/#research">Research</a>
+        <a href="/#publications">Publications</a>
+        <a href="/#presentations">Presentations</a>
+        <a href="/#teaching">Teaching</a>
+        <a href="/#awards">Awards</a>
+        <a href="/#contact">Contact</a>
       </nav>
-    </div>
+      <nav class="op-pages" aria-label="Other pages">
+      </nav>
+    </header>
+
+    <main id="content" class="op-main">
+      <section id="about" class="op-section op-hero">
+  <div class="op-hero__text">
+    <h1>Sam Kelson</h1>
+    <p class="op-tagline">PhD Student · HSX Stellarator · UW–Madison</p>
+    <div class="op-panel"><p>I am a PhD student in Nuclear Engineering and Engineering Physics at the University of Wisconsin–Madison, advised by Prof. Benedikt Geiger. I work on the <a href="https://www.hsx.wisc.edu/">Helically Symmetric eXperiment (HSX)</a>, a stellarator, where I am leading the development of a Python package for analyzing diagnostic data and studying divertor designs through simulation.</p>
+<p>Before that I earned my bachelor's degree in Physics and Applied Math at Brandeis University, with a thesis on simulations for future particle colliders.</p>
+<p>Outside of research, I enjoy rock climbing, playing along with 90's music on my guitar, and doing trivia with friends.</p>
+<p><a href="https://www.hsx.wisc.edu/staff/kelson-sam/">HSX staff page</a> · <a href="https://github.com/SamKelson">GitHub</a> · <a href="https://www.linkedin.com/in/samuel-kelson-26a8b72bb/">LinkedIn</a></p>
+</div>
   </div>
+  <img class="op-hero__photo" src="/assets/images/thumbs/headshot.jpg" alt="Portrait of Sam Kelson">
+</section>
+<section id="education" class="op-section">
+  <h2>Education</h2>
+  <div class="op-panel">
+<h3 id="university-of-wisconsin%E2%80%93madison-%7C-aug-2025-%E2%80%93-present" tabindex="-1"><span>University of Wisconsin–Madison</span> <span class="op-date">Aug 2025 – Present</span></h3>
+<p><em>Ph.D. Nuclear Engineering and Engineering Physics</em></p>
+<p>Advised by Prof. Benedikt Geiger</p>
+<h3 id="brandeis-university-%7C-aug-2021-%E2%80%93-may-2025" tabindex="-1"><span>Brandeis University</span> <span class="op-date">Aug 2021 – May 2025</span></h3>
+<p><em>B.S. Physics and Applied Math, Minor in Computer Science</em></p>
+<ul>
+<li>Summa cum laude with highest honors</li>
+<li>Thesis: &quot;Sensitivity to longitudinal vector boson scattering in W<sup>±</sup>W<sup>±</sup>jj at future hadron colliders&quot;, advised by Prof. Aram Apyan</li>
+</ul>
 </div>
-
-
-    <div class="initial-content">
-      
-
-  
-
-
-  
-  
-
-
-
-  
-
-
-
-<div class="page__hero--overlay"
-  style="background-color: #5e616c; background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/assets/images/sun-space-header.jpg');"
->
-  
-    <div class="wrapper">
-      <h1 id="page-title" class="page__title" itemprop="headline">
-        
-          Hello
-        
-      </h1>
-      
-        <p class="page__lead">I am an undergraduate student at Brandeis University studying Physics, Mathmatics, and Computer Science.<br>
-</p>
-      
-      
-
-
-      
-      
-    </div>
-  
-  
+</section>
+<section id="research" class="op-section">
+  <h2>Research</h2>
+  <div class="op-panel">
+<h3 id="helically-symmetric-experiment-(hsx)-%7C-aug-2025-%E2%80%93-present" tabindex="-1"><span>Helically Symmetric eXperiment (HSX)</span> <span class="op-date">Aug 2025 – Present</span></h3>
+<p><em>Graduate Research Assistant, UW–Madison</em></p>
+<ul>
+<li>Aid in run day operations for HSX, including operator training and vacuum component maintenance</li>
+<li>Lead the development of a modern Python code package for the analysis of diagnostic data from HSX</li>
+<li>Evaluate the configuration space of HSX divertor schemes through fieldline-following simulations in FLARE</li>
+</ul>
+<h3 id="3d-plasma-surface-interaction-(3d-psi)-%7C-aug-2025-%E2%80%93-present" tabindex="-1"><span>3D Plasma Surface Interaction (3D-PSI)</span> <span class="op-date">Aug 2025 – Present</span></h3>
+<p><em>Graduate Research Assistant, UW–Madison</em></p>
+<ul>
+<li>Analyzed the effects of divertor shape modifications for heat load mitigation at the Wendelstein 7-X (W7-X) fusion experiment using simulations in EMC3-EIRENE</li>
+</ul>
+<h3 id="research-assistant-for-prof.-aram-apyan-%7C-jan-2022-%E2%80%93-may-2025" tabindex="-1"><span>Research Assistant for Prof. Aram Apyan</span> <span class="op-date">Jan 2022 – May 2025</span></h3>
+<p><em>Brandeis University</em></p>
+<ul>
+<li>Designed and implemented machine learning models in Python with simulated data to separate the polarization states of same-sign W boson pairs in Vector Boson Scattering (VBS) events at the Large Hadron Collider</li>
+<li>Joined a group of researchers at Brookhaven National Laboratory (BNL) investigating the ability of future particle colliders to detect new particles using these models</li>
+<li>Developed and distributed computationally intensive data evaluation programs through high throughput computing frameworks at BNL</li>
+<li>Helped manage and develop Bash scripts for computational workloads that combined multiple tools</li>
+<li>Generated performance plots of Boosted Decision Trees in separation studies using likelihood fits on histograms</li>
+</ul>
+<h3 id="iris-hep-fellows-program-%7C-jun-2024-%E2%80%93-sept-2024" tabindex="-1"><span>IRIS-HEP Fellows Program</span> <span class="op-date">Jun 2024 – Sept 2024</span></h3>
+<ul>
+<li>Engineered software updates for the Columnar Object Framework for Effective Analysis (Coffea)</li>
+<li>Updated analysis tools for the study of ATLAS PHYSLITE data in Python</li>
+<li>Picked up basic parallel programming skills</li>
+</ul>
+<h3 id="us-atlas-super-program-%7C-jun-2022-%E2%80%93-aug-2022" tabindex="-1"><span>US ATLAS SUPER Program</span> <span class="op-date">Jun 2022 – Aug 2022</span></h3>
+<p><em>Summer Undergraduate Program for Exceptional Researchers</em></p>
+<ul>
+<li>Conducted a research project working with computational analysis tools used at the ATLAS experiment</li>
+<li>Learned basic high-energy particle and detector physics</li>
+</ul>
+<h3 id="science-research-in-the-high-school-program-%7C-sept-2018-%E2%80%93-jun-2021" tabindex="-1"><span>Science Research in the High School Program</span> <span class="op-date">Sept 2018 – Jun 2021</span></h3>
+<p><em>Mentored by Dr. Katherine Dooley, Cardiff University</em></p>
+<ul>
+<li>Simulated the Laser Interferometer Gravitational-Wave Observatory (LIGO) using FINESSE</li>
+<li>Researched the effects of laser power loss due to scattering and absorption within the interferometer</li>
+<li>Constructed a physical model of an interferometer using high-quality optical equipment</li>
+</ul>
 </div>
-
-
-
-<div id="main" role="main">
-  <article class="splash" itemscope itemtype="https://schema.org/CreativeWork">
-    <meta itemprop="headline" content="Hello">
-    <meta itemprop="description" content="I am an undergraduate student at Brandeis University studying Physics, Mathmatics, and Computer Science.">
-    
-    
-
-    <section class="page__content" itemprop="text">
-      
-<div class="feature__wrapper">
-
-  
-    <div class="feature__item--2wide">
-      <div class="archive__item">
-        
-          <div class="archive__item-teaser">
-            <img src="/assets/images/SamKelsonHeadshot.jpeg"
-               alt="Sam Kelson Avatar"
-                 style="width: 255px;"">
-            
-          </div>
-        
-
-        <div class="archive__item-body">
-            
-              <h2 class="archive__item-title">
-                
-                <a href="/about/">About</a>
-                
-              </h2>
-            
-
-          
-        </div>
-      </div>
-    </div>
-  
-    <div class="feature__item--2wide">
-      <div class="archive__item">
-        
-          <div class="archive__item-teaser">
-            <img src="/assets/images/TECSetupPic.png"
-               alt="Setup of a thermal control project"
-                 ">
-            
-          </div>
-        
-
-        <div class="archive__item-body">
-            
-              <h2 class="archive__item-title">
-                
-                <a href="/projects/">Projects</a>
-                
-              </h2>
-            
-
-          
-        </div>
-      </div>
-    </div>
-  
-
+</section>
+<section id="publications" class="op-section">
+  <h2>Publications</h2>
+  <div class="op-panel">
+<ol>
+<li>B. Geiger et al., &quot;The HSX stellarator: History, design, construction and operation,&quot; <em>Plasma Physics and Controlled Fusion</em>, vol. 68, no. 11, p. 115032, Nov. 2026. <a href="https://doi.org/10.1088/1361-6587/aec325">doi:10.1088/1361-6587/aec325</a></li>
+<li>A. Apyan, <strong>S. Kelson</strong>, C. Mwewa, M.-A. Pleier, L. Nedic, and K. Potamianos, &quot;Sensitivity to longitudinal vector boson scattering and doubly charged Higgs boson production in W<sup>±</sup>W<sup>±</sup>jj at future hadron colliders,&quot; <em>Phys. Rev. D</em>, vol. 112, p. 093001, Nov. 2025. <a href="https://doi.org/10.1103/99r1-vq2h">doi:10.1103/99r1-vq2h</a></li>
+</ol>
 </div>
-
-
-    </section>
-  </article>
+</section>
+<section id="presentations" class="op-section">
+  <h2>Presentations</h2>
+  <div class="op-panel">
+<h3 id="iris-hep-fellowship-final-presentation-%7C-aug-2024" tabindex="-1"><span>IRIS-HEP Fellowship Final Presentation</span> <span class="op-date">Aug 2024</span></h3>
+<p>Development of experiment-specific data schemas for Coffea. Also presented to the ATLAS PHYSLITE sub-committee.</p>
+<h3 id="poughkeepsie-chapter-of-the-association-for-computing-machinery-%7C-jan-2023" tabindex="-1"><span>Poughkeepsie Chapter of the Association for Computing Machinery</span> <span class="op-date">Jan 2023</span></h3>
+<p>Using machine learning to measure the polarizations of same-sign W boson pairs from proton-proton collisions at the Large Hadron Collider</p>
+<h3 id="brandeis-scifest-xi-%7C-aug-2022" tabindex="-1"><span>Brandeis SciFest XI</span> <span class="op-date">Aug 2022</span></h3>
+<p>Poster: Using machine learning to measure the polarizations of same-sign W boson pairs in association with two jets in proton-proton collisions</p>
+<h3 id="us-atlas-super-symposium-%7C-aug-2022" tabindex="-1"><span>US ATLAS SUPER Symposium</span> <span class="op-date">Aug 2022</span></h3>
+<p>Using machine learning to measure the polarizations of same-sign W boson pairs in association with two jets in proton-proton collisions</p>
+<h3 id="upstate-new-york-jshs-sub-regionals-and-regionals-%7C-feb-%E2%80%93-mar-2021" tabindex="-1"><span>Upstate New York JSHS Sub-Regionals and Regionals</span> <span class="op-date">Feb – Mar 2021</span></h3>
+<p>Effect of arm mirror loss on the sensitivity of gravitational wave detectors using FINESSE simulations. Won 1st place in Sub-Regionals.</p>
 </div>
+</section>
+<section id="teaching" class="op-section">
+  <h2>Teaching</h2>
+  <div class="op-panel">
+<h3 id="ta%2C-introduction-to-thermodynamics-(phys-40a)-%7C-jan-2025-%E2%80%93-may-2025" tabindex="-1"><span>TA, Introduction to Thermodynamics (PHYS-40A)</span> <span class="op-date">Jan 2025 – May 2025</span></h3>
+<p>Guided students through the fundamentals of thermodynamics and statistical mechanics. Course taught by Prof. Michael Hagan.</p>
+<h3 id="ta%2C-quantum-mechanics-ii-(phys-31b)-%7C-aug-2024-%E2%80%93-dec-2024" tabindex="-1"><span>TA, Quantum Mechanics II (PHYS-31B)</span> <span class="op-date">Aug 2024 – Dec 2024</span></h3>
+<p>Lectured and taught physics students in second-semester undergraduate quantum mechanics. Course taught by Prof. Brian Swingle.</p>
+<h3 id="undergraduate-department-representative%2C-physics-%7C-aug-2023-%E2%80%93-may-2025" tabindex="-1"><span>Undergraduate Department Representative, Physics</span> <span class="op-date">Aug 2023 – May 2025</span></h3>
+<p>Hosted events encouraging underclassmen to study physics at Brandeis, connected students and faculty, and mentored new students in the department.</p>
+<h3 id="ta%2C-advanced-introductory-physics-(phys-15a)-%7C-aug-2022-%E2%80%93-dec-2022" tabindex="-1"><span>TA, Advanced Introductory Physics (PHYS-15A)</span> <span class="op-date">Aug 2022 – Dec 2022</span></h3>
+<p>Tutored students in introductory physics concepts at an accelerated level. Course taught by Prof. Aram Apyan.</p>
+</div>
+</section>
+<section id="awards" class="op-section">
+  <h2>Awards</h2>
+  <div class="op-panel">
+<h3 id="brandeis-physics-department-faculty-prize-%7C-may-2025" tabindex="-1"><span>Brandeis Physics Department Faculty Prize</span> <span class="op-date">May 2025</span></h3>
+<h3 id="brandeis-dean's-list-%7C-2021-%E2%80%93-2025" tabindex="-1"><span>Brandeis Dean's List</span> <span class="op-date">2021 – 2025</span></h3>
+<h3 id="justice-brandeis-scholarship-%7C-fall-2021-%E2%80%93-spring-2025" tabindex="-1"><span>Justice Brandeis Scholarship</span> <span class="op-date">Fall 2021 – Spring 2025</span></h3>
+<h3 id="upstate-new-york-jshs-sub-regionals%2C-physical-sciences%2C-1st-place-%7C-feb-2021" tabindex="-1"><span>Upstate New York JSHS Sub-Regionals, Physical Sciences, 1st place</span> <span class="op-date">Feb 2021</span></h3>
+</div>
+</section>
+<section id="contact" class="op-section">
+  <h2>Contact</h2>
+  <div class="op-panel">
+<ul>
+<li><a href="https://www.hsx.wisc.edu/staff/kelson-sam/">HSX staff page</a></li>
+<li><a href="https://www.linkedin.com/in/samuel-kelson-26a8b72bb/">LinkedIn</a></li>
+<li><a href="https://github.com/SamKelson">GitHub</a></li>
+</ul>
+</div>
+</section>
 
-    </div>
+      <footer class="op-footer">
+  
 
-    
 
-    <div id="footer" class="page__footer">
-      <footer>
-        <!-- start custom footer snippets -->
-
-<!-- end custom footer snippets -->
-        <div class="page__footer-follow">
+<div class="page__footer-follow">
   <ul class="social-icons">
      
   </ul>
 </div>
 
+
 <div class="page__footer-copyright">
-  &copy; 2025 Sam Kelson. Powered by
+  &copy; 2026 Sam Kelson. Powered by
   <a href="https://www.11ty.dev/" rel="nofollow">Eleventy</a> &amp;
   <a
     href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/"
@@ -286,20 +283,7 @@
   (adapted as
   <a href="https://github.com/quinnanya/eleven-mistakes">Eleven Mistakes</a>).
 </div>
-
-      </footer>
-    </div>
-
-    
-  <script src="/assets/js/main.min.js"></script>
-
-
-
-
-
-
-
-
-
+</footer>
+    </main>
   </body>
 </html>

@@ -2,87 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
         
         <url>
-            <loc>https://samkelson.github.io/projects/novgorod-birchbark-letters/</loc>
-            <lastmod>Wed Dec 26 2012 00:00:00 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
             <loc>https://samkelson.github.io/cv/</loc>
             <lastmod>Fri Jan 12 2024 00:00:00 GMT+0000 (Coordinated Universal Time)</lastmod>
         </url>
         
         <url>
-            <loc>https://samkelson.github.io/projects/intro_to_3d_printing/</loc>
-            <lastmod>Sun Jan 28 2024 00:00:00 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
-            <loc>https://samkelson.github.io/projects/3D_remixing/</loc>
-            <lastmod>Sun Feb 04 2024 00:00:00 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
-            <loc>https://samkelson.github.io/projects/robotic_tracking_car_enclosure/</loc>
-            <lastmod>Sun Jul 07 2024 00:00:00 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
-            <loc>https://samkelson.github.io/blog/2025/01/15/a-case-for-eyeballs/</loc>
-            <lastmod>Wed Jan 15 2025 00:00:00 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
-            <loc>https://samkelson.github.io/projects/prosthetic_hand/</loc>
-            <lastmod>Mon Mar 17 2025 00:00:00 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
-            <loc>https://samkelson.github.io/projects/guitar_buddy/</loc>
-            <lastmod>Wed Mar 26 2025 00:00:00 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
-            <loc>https://samkelson.github.io/blog/</loc>
-            <lastmod>Sat May 03 2025 19:44:59 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
             <loc>https://samkelson.github.io/</loc>
-            <lastmod>Sat May 03 2025 19:44:59 GMT+0000 (Coordinated Universal Time)</lastmod>
+            <lastmod>Tue Dec 29 2026 04:21:59 GMT+0000 (Coordinated Universal Time)</lastmod>
         </url>
         
         <url>
             <loc>https://samkelson.github.io/404.html</loc>
-            <lastmod>Sat May 03 2025 19:44:59 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
-            <loc>https://samkelson.github.io/about/</loc>
-            <lastmod>Sat May 03 2025 19:44:59 GMT+0000 (Coordinated Universal Time)</lastmod>
+            <lastmod>Tue Dec 29 2026 04:21:59 GMT+0000 (Coordinated Universal Time)</lastmod>
         </url>
         
         <url>
             <loc>https://samkelson.github.io/collection-archive/</loc>
-            <lastmod>Sat May 03 2025 19:44:59 GMT+0000 (Coordinated Universal Time)</lastmod>
+            <lastmod>Tue Dec 29 2026 04:21:59 GMT+0000 (Coordinated Universal Time)</lastmod>
         </url>
         
         <url>
             <loc>https://samkelson.github.io/page-archive/</loc>
-            <lastmod>Sat May 03 2025 19:44:59 GMT+0000 (Coordinated Universal Time)</lastmod>
-        </url>
-        
-        <url>
-            <loc>https://samkelson.github.io/projects/</loc>
-            <lastmod>Sat May 03 2025 19:44:59 GMT+0000 (Coordinated Universal Time)</lastmod>
+            <lastmod>Tue Dec 29 2026 04:21:59 GMT+0000 (Coordinated Universal Time)</lastmod>
         </url>
         
         <url>
             <loc>https://samkelson.github.io/sitemap/</loc>
-            <lastmod>Sat May 03 2025 19:44:59 GMT+0000 (Coordinated Universal Time)</lastmod>
+            <lastmod>Tue Dec 29 2026 04:21:59 GMT+0000 (Coordinated Universal Time)</lastmod>
         </url>
         
         <url>
             <loc>https://samkelson.github.io/tags/</loc>
-            <lastmod>Sat May 03 2025 19:44:59 GMT+0000 (Coordinated Universal Time)</lastmod>
+            <lastmod>Tue Dec 29 2026 04:21:59 GMT+0000 (Coordinated Universal Time)</lastmod>
         </url>
 </urlset>

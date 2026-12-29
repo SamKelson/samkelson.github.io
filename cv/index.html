@@ -1,12 +1,15 @@
 
+
 <!doctype html>
 <!--
-  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
-  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
   Free for personal and commercial use under the MIT license
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
-<html lang='en-US' class="no-js">
+
+<html lang="en-US" class="no-js" dir="ltr">
   <head>
     <meta charset="utf-8">
 
@@ -70,12 +73,13 @@
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
 </script>
 
 <!-- For all browsers -->
 <link rel="stylesheet" href="/assets/styles/minimal-mistakes.css">
-<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css"></noscript>
 
 <meta name="google-site-verification" content="wTUyk60X6_1EZ-bxZCY-C9yCqLAkxw0IqwThVVDFQ-o" />
 
@@ -107,7 +111,7 @@
   </head>
 
   <body class="layout--">
-    <nav class="skip-links">
+    <nav class="skip-links" aria-label="Skip links">
   <ul>
     <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
     <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
@@ -115,29 +119,29 @@
   </ul>
 </nav>
 
-    <!--[if lt IE 9]>
-<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
-<![endif]-->
-
     
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
         
         <a class="site-title" href="/">
           Sam Kelson
           
         </a>
         <ul class="visible-links"><li class="masthead__menu-item">
-              <a href="/">Home</a>
+              <a
+                href="/"
+                
+                
+              >Home</a>
             </li><li class="masthead__menu-item">
-              <a href="/about/">About</a>
-            </li><li class="masthead__menu-item">
-              <a href="/projects/">Projects</a>
-            </li><li class="masthead__menu-item">
-              <a href="/blog/">Blog</a>
+              <a
+                href="/#about"
+                
+                
+              >About</a>
             </li></ul>
         
         <button class="greedy-nav__toggle hidden" type="button">
@@ -153,6 +157,7 @@
 
     <div class="initial-content">
       
+
 
   
 
@@ -181,11 +186,12 @@
 
 
       
-      
     </div>
   
   
 </div>
+
+
 
 
 
@@ -217,7 +223,7 @@
         
         <!-- ToDo: something is fucky here and not sure why the below doesnt work for the if, overiding for now -->
           <aside class="sidebar__right sticky ">
-            <nav class="toc">
+            <nav class="toc" aria-label="Table of contents">
               <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> Contents</h4></header>
               <div class="toc__menu" >
         <ol><li><a href="#education">Education</a></li><li><a href="#work-experience">Work experience</a></li><li><a href="#service">Service</a></li><li><a href="#awards">Awards</a></li><li><a href="#grants">Grants</a></li><li><a href="#publications">Publications</a></li><li><a href="#talks-and-presentations">Talks and Presentations</a></li><li><a href="#current-projects">Current Projects</a></li><li><a href="#selected-past-projects">Selected Past Projects</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#professional-organizations">Professional Organizations</a></li><li><a href="#languages">Languages</a></li></ol>
@@ -249,9 +255,11 @@
         
 
 
+
         <!---->
 
   <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2024-01-12T00:00:00+00:00">January 12th 2024</time></p>
+
 
       </footer>
 
@@ -274,14 +282,19 @@
         <!-- start custom footer snippets -->
 
 <!-- end custom footer snippets -->
-        <div class="page__footer-follow">
+        
+  
+
+
+<div class="page__footer-follow">
   <ul class="social-icons">
      
   </ul>
 </div>
 
+
 <div class="page__footer-copyright">
-  &copy; 2025 Sam Kelson. Powered by
+  &copy; 2026 Sam Kelson. Powered by
   <a href="https://www.11ty.dev/" rel="nofollow">Eleventy</a> &amp;
   <a
     href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/"
@@ -297,7 +310,6 @@
 
     
   <script src="/assets/js/main.min.js"></script>
-
 
 
 
