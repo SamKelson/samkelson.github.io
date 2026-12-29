@@ -16,7 +16,7 @@
 
     <header class="op-sidebar">
       <a class="op-identity" href="/#about">
-        <img src="{{ profile.photo | url }}" alt="">
+        <img src="{{ profile.avatar | default: profile.photo | url }}" alt="">
         <strong>{{ profile.name }}</strong>
       </a>
       <nav class="op-nav" aria-label="Home page sections">
