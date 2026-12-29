@@ -35,14 +35,12 @@
         <p class="page__lead">{{ excerpt | markdownify | remove: "<p>" | remove: "</p>" }}</p>
       {% endif %}
       {% include components/page__meta.html %}
-      {% if header.cta_url %}
-        <p><a href="{{ header.cta_url | url }}" class="btn btn--light-outline btn--large">{{ header.cta_label | default: site.data.ui-text[site.locale].more_label | default: "Learn More" }}</a></p>
-      {% endif %}
       {% if header.actions %}
         <p>
         {% for action in header.actions %}
           <a href="{{ action.url | url }}" class="btn btn--light-outline btn--large">{{ action.label | default: site.data.ui-text[site.locale].more_label | default: "Learn More" }}</a>
         {% endfor %}
+        </p>
       {% endif %}
     </div>
   {% else %}

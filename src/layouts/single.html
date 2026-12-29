@@ -1,6 +1,7 @@
 ---
 layout: default.html
 ---
+{%- assign locale = page.locale | default: layout.locale | default: site.locale %}
 
 {% if header.overlay_color or header.overlay_image or header.image %}
   {% include components/page__hero.html %}
@@ -8,7 +9,11 @@ layout: default.html
   {% include components/page__hero_video.html %}
 {% endif %}
 
-{% if url != "/" and site.breadcrumbs %}
+{% assign breadcrumbs_enabled = site.breadcrumbs %}
+{% if breadcrumbs != null %}
+  {% assign breadcrumbs_enabled = breadcrumbs %}
+{% endif %}
+{% if url != "/" and breadcrumbs_enabled %}
   {% unless paginator %}
     {% include components/breadcrumbs.html %}
   {% endunless %}
@@ -37,7 +42,7 @@ layout: default.html
         {% if toc %}
         <!-- ToDo: something is fucky here and not sure why the below doesnt work for the if, overiding for now -->
           <aside class="sidebar__right sticky {% if page.toc_sticky %}sticky{% endif %}">
-            <nav class="toc">
+            <nav class="toc" aria-label="Table of contents">
               <header><h4 class="nav__title"><i class="fas fa-{{ page.toc_icon | default: 'file-alt' }}"></i> {{ toc_label | default: "On this page" }}</h4></header>
               {{ content | toc: '{"tags":["h2","h3"],"wrapper":"div","wrapperClass":"toc__menu"}' }}
             </nav>

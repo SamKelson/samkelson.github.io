@@ -1,6 +1,7 @@
 ---
 layout: default.html
 ---
+{%- assign locale = page.locale | default: layout.locale | default: site.locale %}
 
 {% if header.overlay_color or header.overlay_image or header.image %}
   {% include components/page__hero.html %}

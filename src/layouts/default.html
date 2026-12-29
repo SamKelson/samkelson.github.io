@@ -1,14 +1,10 @@
 ---
 ---
+{%- assign locale = page.locale | default: layout.locale | default: site.locale %}
 
 <!doctype html>
-<!--
-  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
-  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
-  Free for personal and commercial use under the MIT license
-  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
--->
-<html lang='{{ site.locale }}' class="no-js">
+{% include components/copyright.html %}
+<html lang="{{ site.locale | replace: '_', '-' | default: 'en' }}" class="no-js" dir="{{ page.direction | default: layout.direction | default: site.direction | default: 'ltr' }}">
   <head>
     {% include components/head.html %}
     {% include components/head/custom.html %}
@@ -16,7 +12,6 @@
 
   <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}">
     {% include components/skip-links.html %}
-    {% include components/browser-upgrade.html %}
     {% include components/masthead.html %}
 
     <div class="initial-content">
@@ -37,6 +32,5 @@
     </div>
 
     {% include components/scripts.html %}
-
   </body>
 </html>
