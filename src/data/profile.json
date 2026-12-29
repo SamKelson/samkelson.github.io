@@ -1,0 +1,10 @@
+{
+  "name": "Sam Kelson",
+  "tagline": "Physics · Mathematics · Computer Science",
+  "photo": "/assets/images/thumbs/headshot.jpg",
+  "background": {
+    "video": "/assets/video/background.mp4",
+    "video_small": "/assets/video/background-small.mp4",
+    "still": "/assets/video/background.jpg"
+  }
+}

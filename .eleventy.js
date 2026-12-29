@@ -74,6 +74,12 @@ module.exports = function (eleventyConfig) {
 
     eleventyConfig.addPlugin(xmlFiltersPlugin);
 
+    // The blog is switched off for now. To bring it back, delete these three
+    // lines and add {"title": "Blog", "url": "/blog/"} to src/data/navigation.json
+    eleventyConfig.ignores.add("src/blog.html");
+    eleventyConfig.ignores.add("src/posts/**");
+    eleventyConfig.ignores.add("src/feed.njk");
+
     // Custom Collections
     eleventyConfig.addCollection("pages", (collection) =>
         collection.getFilteredByGlob("./src/pages/**/*")

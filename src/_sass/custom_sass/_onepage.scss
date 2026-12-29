@@ -46,8 +46,10 @@
       height: 100%;
       object-fit: contain;
       /* fade the edges so the frame of the video never shows */
-      mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
-      transform: translate(-50%, -50%) scale(1.25);
+      mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent),
+        linear-gradient(transparent, #000 8%, #000 92%, transparent);
+      mask-composite: intersect;
+      transform: translate(-50%, -50%);
     }
   }
 
@@ -96,7 +98,8 @@
     &:hover { color: #fff; }
   }
 
-  .op-nav a[aria-current] {
+  .op-nav a[aria-current],
+  .op-pages a[aria-current] {
     color: #fff;
     background: rgba(231, 155, 240, 0.16);
   }
@@ -191,6 +194,17 @@
     }
   }
 
+  .op-page {
+    min-height: 60vh;
+
+    h1 {
+      margin: 0 0 1.75rem;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      line-height: 1;
+      text-shadow: 0 0 1.5rem var(--op-bg);
+    }
+  }
+
   .op-hero__text { flex: 1 1 0; min-width: 0; }
 
   .op-tagline {
@@ -280,7 +294,13 @@
     }
 
     .op-nav { position: relative; display: flex; flex: 1; overflow-x: auto; scrollbar-width: none; }
-    .op-pages { display: none; }
+    .op-pages {
+      flex: none;
+      margin: 0 0 0 0.5rem;
+      padding: 0 0 0 0.5rem;
+      border-top: 0;
+      border-left: 1px solid var(--op-line);
+    }
 
     .op-main { margin-left: 0; }
     .op-section { padding: 3rem 0; scroll-margin-top: 2rem; }
@@ -295,6 +315,7 @@
     }
 
     .op-hero__photo { width: 9rem; height: 11rem; }
+    .op-page { padding-top: 5.5rem; }
   }
 }
 

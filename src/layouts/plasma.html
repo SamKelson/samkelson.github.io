@@ -1,0 +1,40 @@
+{%- comment %} Shared frame: plasma background, sidebar and footer. {% endcomment -%}
+<!doctype html>
+{% include components/copyright.html %}
+<html lang="{{ site.locale | default: 'en' }}" class="no-js">
+  <head>
+    {% include components/head.html %}
+    {% include components/head/custom.html %}
+    <script src="{{ '/assets/js/onepage.js' | url }}" defer></script>
+  </head>
+  <body class="onepage">
+    <a class="op-skip" href="#content">Skip to content</a>
+
+    <div class="op-background" aria-hidden="true">
+      <video muted playsinline preload="none" tabindex="-1" poster="{{ profile.background.still | url }}" data-src="{{ profile.background.video | url }}" data-src-small="{{ profile.background.video_small | default: profile.background.video | url }}"></video>
+    </div>
+
+    <header class="op-sidebar">
+      <a class="op-identity" href="/#about">
+        <img src="{{ profile.photo | url }}" alt="">
+        <strong>{{ profile.name }}</strong>
+      </a>
+      <nav class="op-nav" aria-label="Home page sections">
+        <a href="/#about">About</a>
+        {%- for section in homeSections %}
+        <a href="/#{{ section.id }}">{{ section.title }}</a>
+        {%- endfor %}
+      </nav>
+      <nav class="op-pages" aria-label="Other pages">
+        {%- for link in navigation.main %}{% unless link.url contains '#' or link.url == '/' %}
+        <a href="{{ link.url | url }}"{% if link.url == page.url %} aria-current="page"{% endif %}>{{ link.page_title | default: link.title }}</a>
+        {%- endunless %}{% endfor %}
+      </nav>
+    </header>
+
+    <main id="content" class="op-main">
+      {{ content }}
+      <footer class="op-footer">{% include components/footer.html %}</footer>
+    </main>
+  </body>
+</html>

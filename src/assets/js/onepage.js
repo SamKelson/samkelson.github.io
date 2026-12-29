@@ -20,7 +20,10 @@
 
     function step() {
       if (reducedMotion.matches) { running = false; return; }
-      var target = scrollProgress() * Math.max(0, video.duration - 0.05);
+      // On a short page, go only part of the way round instead of racing.
+      var range = document.documentElement.scrollHeight - window.innerHeight;
+      var share = Math.min(1, range / (1.5 * window.innerHeight));
+      var target = scrollProgress() * share * Math.max(0, video.duration - 0.05);
       if (position === null) position = target;
       position += (target - position) * 0.15;
       if (Math.abs(target - position) < 0.01) position = target;
@@ -47,7 +50,8 @@
 
   if (video && !reducedMotion.matches && !saveData) {
     // Load the whole file first: seeking then works on any server.
-    fetch(video.dataset.src)
+    var phone = window.matchMedia("(max-width: 820px)").matches;
+    fetch(phone ? video.dataset.srcSmall : video.dataset.src)
       .then(function (response) {
         if (!response.ok) throw new Error("Background video: " + response.status);
         return response.blob();
@@ -71,6 +75,7 @@
   var sections = links.map(function (a) {
     return document.getElementById(decodeURIComponent(a.hash.slice(1)));
   });
+  var onHomePage = sections.some(Boolean);
   var current = -1;
 
   function highlight() {
@@ -90,7 +95,9 @@
     nav.scrollTo({ left: links[active].offsetLeft - nav.clientWidth / 2 + links[active].offsetWidth / 2 });
   }
 
-  window.addEventListener("scroll", highlight, { passive: true });
-  window.addEventListener("resize", highlight);
-  highlight();
+  if (onHomePage) {
+    window.addEventListener("scroll", highlight, { passive: true });
+    window.addEventListener("resize", highlight);
+    highlight();
+  }
 })();

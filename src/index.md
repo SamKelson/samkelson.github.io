@@ -4,13 +4,6 @@ layout: onepage.html
 permalink: /
 hidden: true
 excerpt: "Sam Kelson: physics, mathematics and computer science."
-hero:
-  name: "Sam Kelson"
-  tagline: "Physics · Mathematics · Computer Science"
-  photo: /assets/images/thumbs/headshot.jpg
-background:
-  video: /assets/video/background.mp4
-  still: /assets/video/background.jpg
 ---
 
 {% comment %}
@@ -26,6 +19,7 @@ HOW THIS PAGE WORKS (nothing in this block is published)
     A sentence or two, or a bullet list.
 
 - Everything else is ordinary Markdown.
+- Name, tagline, photo and background video are in src/data/profile.json.
 {% endcomment %}
 
 I am an undergraduate student at Brandeis University studying Physics, Mathematics, and Computer Science.

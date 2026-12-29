@@ -1,53 +1,18 @@
+---
+layout: plasma.html
+---
 {%- assign page_sections = content | page_sections -%}
-<!doctype html>
-{% include components/copyright.html %}
-<html lang="{{ site.locale | default: 'en' }}" class="no-js">
-  <head>
-    {% include components/head.html %}
-    {% include components/head/custom.html %}
-    <script src="{{ '/assets/js/onepage.js' | url }}" defer></script>
-  </head>
-  <body class="onepage">
-    <a class="op-skip" href="#content">Skip to content</a>
-
-    <div class="op-background" aria-hidden="true">
-      <video muted playsinline preload="none" tabindex="-1" poster="{{ background.still | url }}" data-src="{{ background.video | url }}"></video>
-    </div>
-
-    <header class="op-sidebar">
-      <a class="op-identity" href="#about">
-        <img src="{{ hero.photo | url }}" alt="">
-        <strong>{{ hero.name }}</strong>
-      </a>
-      <nav class="op-nav" aria-label="Page sections">
-        <a href="#about">About</a>
-        {%- for section in page_sections.sections %}
-        <a href="#{{ section.id }}">{{ section.title }}</a>
-        {%- endfor %}
-      </nav>
-      <nav class="op-pages" aria-label="Other pages">
-        {%- for link in navigation.main %}{% unless link.url contains '#' or link.url == '/' %}
-        <a href="{{ link.url | url }}">{{ link.page_title | default: link.title }}</a>
-        {%- endunless %}{% endfor %}
-      </nav>
-    </header>
-
-    <main id="content" class="op-main">
-      <section id="about" class="op-section op-hero">
-        <div class="op-hero__text">
-          <h1>{{ hero.name }}</h1>
-          {% if hero.tagline %}<p class="op-tagline">{{ hero.tagline }}</p>{% endif %}
-          <div class="op-panel">{{ page_sections.intro }}</div>
-        </div>
-        <img class="op-hero__photo" src="{{ hero.photo | url }}" alt="Portrait of {{ hero.name }}">
-      </section>
-      {%- for section in page_sections.sections %}
-      <section id="{{ section.id }}" class="op-section">
-        <h2>{{ section.title }}</h2>
-        <div class="op-panel">{{ section.html }}</div>
-      </section>
-      {%- endfor %}
-      <footer class="op-footer">{% include components/footer.html %}</footer>
-    </main>
-  </body>
-</html>
+<section id="about" class="op-section op-hero">
+  <div class="op-hero__text">
+    <h1>{{ profile.name }}</h1>
+    {% if profile.tagline %}<p class="op-tagline">{{ profile.tagline }}</p>{% endif %}
+    <div class="op-panel">{{ page_sections.intro }}</div>
+  </div>
+  <img class="op-hero__photo" src="{{ profile.photo | url }}" alt="Portrait of {{ profile.name }}">
+</section>
+{%- for section in page_sections.sections %}
+<section id="{{ section.id }}" class="op-section">
+  <h2>{{ section.title }}</h2>
+  <div class="op-panel">{{ section.html }}</div>
+</section>
+{%- endfor %}
