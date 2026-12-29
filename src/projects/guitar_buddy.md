@@ -9,6 +9,7 @@ toc_label: "Contents"
 header:
   //todo: fix header image
   overlay_image: /assets/images/guitarBuddy/guitar_buddy_banner.jpg
+  teaser: /assets/images/thumbs/guitar_buddy.jpg
   overlay_filter: 0.4
 description: "Fretting Hand Guitar Accessibility Tool"
 ---

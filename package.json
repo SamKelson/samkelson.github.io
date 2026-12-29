@@ -9,6 +9,7 @@
     "build:eleventy": "eleventy",
     "start": "npm-run-all build:sass --parallel watch:*",
     "build": "npm-run-all build:*",
+    "background": "scripts/make-background.sh",
     "debug": "DEBUG=Eleventy:* eleventy"
   },
   "keywords": [],

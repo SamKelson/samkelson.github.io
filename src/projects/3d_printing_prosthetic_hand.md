@@ -8,6 +8,7 @@ toc: true
 toc_label: "Contents"
 header:
   overlay_image: /assets/images/EnableHand/EnableHandTopDown.jpg
+  teaser: /assets/images/thumbs/prosthetic_hand.jpg
   overlay_filter: 0.4
 description: "3D Printing an e-NABLE prosthetic hand and learning about open source assistive tech"
 ---

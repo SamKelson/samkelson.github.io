@@ -201,6 +201,9 @@ module.exports = function (eleventyConfig) {
 
     eleventyConfig.addFilter('group_by', groupBy)
 
+    // Home page: split rendered Markdown into the intro and one section per h2
+    eleventyConfig.addFilter("page_sections", pageSections);
+
     // Passthrough copy
     // don't use .gitignore (allows compiling sass to css into a monitored folder WITHOUT committing it to repo)
     eleventyConfig.setUseGitIgnore(false);
@@ -391,6 +394,25 @@ function imageLocationFixer(md) {
 }
 
 
+
+// Used by layouts/onepage.html. "### Title | 2023 - 2025" puts the part after
+// the last "|" on the right as a date.
+function pageSections(html) {
+    const [intro, ...parts] = (html || "").split(/(?=<h2\b)/);
+    const sections = parts.map((part) => {
+        const [heading, attributes, title] = part.match(/^<h2\b([^>]*)>([\s\S]*?)<\/h2>/);
+        const id = (attributes.match(/\bid="([^"]*)"/) || [])[1];
+        const body = part
+            .slice(heading.length)
+            .replace(
+                /(<h3\b[^>]*>)((?:(?!<\/h3>)[\s\S])*)\|((?:(?!<\/h3>)[^|])*)<\/h3>/g,
+                (_, open, name, date) =>
+                    `${open}<span>${name.trim()}</span> <span class="op-date">${date.trim()}</span></h3>`
+            );
+        return { id, title: title.replace(/<[^>]+>/g, ""), html: body };
+    });
+    return { intro, sections };
+}
 
 function numberOfWords(content) {
     return content.split(/\s+/g).length;

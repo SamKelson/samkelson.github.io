@@ -9,6 +9,7 @@ toc_label: "Contents"
 header:
   //todo: fix header image
   overlay_image: /assets/images/RemixingProject/FirstPrintAttemptFinish.jpg
+  teaser: /assets/images/thumbs/3D_remixing.jpg
   overlay_filter: 0.4
 description: "3D Printing a Remixed Cable Organizer"
 ---

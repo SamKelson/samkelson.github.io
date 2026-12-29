@@ -78,7 +78,7 @@
       background-image: linear-gradient(
         to bottom,
         lighten($background-color, 25%),
-        mix($primary-color, #000, 5%) 0.75rem
+        mix($link-color, #000, 5%) 0.75rem
       );
     }
 
@@ -105,7 +105,7 @@
       text-align: center;
 
       &:not([class*="color"]) {
-        color: $primary-color;
+        color: $link-color;
       }
     }
   }

@@ -9,6 +9,7 @@ toc_label: "Contents"
 header:
   //todo: fix header image
   overlay_image: /assets/images/final_nametag.jpg
+  teaser: /assets/images/thumbs/intro_to_3d_printing.jpg
   overlay_filter: 0.4
 description: "3D Printing a nametag and 3DBenchy"
 ---

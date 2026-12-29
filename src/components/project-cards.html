@@ -1,0 +1,5 @@
+<div class="op-cards">
+{%- for project in collections.projects -%}
+<a class="op-card" href="{{ project.url | url }}"><img src="{{ project.data.header.teaser | default: project.data.header.overlay_image | url }}" alt="" loading="lazy" width="640" height="400"><span class="op-card__title">{{ project.data.title }}</span><span class="op-card__text">{{ project.data.description }}</span></a>
+{%- endfor -%}
+</div>

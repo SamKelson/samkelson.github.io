@@ -6,11 +6,12 @@
     },
     {
       "title": "About",
-      "url": "/about/"
+      "url": "/#about"
     },
     {
       "title": "Projects",
-      "url": "/projects/"
+      "url": "/projects/",
+      "page_title": "All projects"
     },
     {
       "title": "Blog",

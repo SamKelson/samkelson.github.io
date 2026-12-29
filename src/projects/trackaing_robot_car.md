@@ -9,6 +9,7 @@ toc_label: "Contents"
 header:
   #todo: fix header image
   overlay_image: /assets/images/RobotCarProj/MysteryMachineBanner.jpg
+  teaser: /assets/images/thumbs/robotic_tracking_car.jpg
   overlay_filter: 0.4
 description: "Designing a chassis enclosure for a robotic tracking car"
 ---
